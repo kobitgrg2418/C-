@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OOPPrinciples")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d1800aa7e44f668463e35861d584709427b87174")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d9e483612ae2f96fe5b2ce7d6032f955a69961a9")]
 [assembly: System.Reflection.AssemblyProductAttribute("OOPPrinciples")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OOPPrinciples")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
