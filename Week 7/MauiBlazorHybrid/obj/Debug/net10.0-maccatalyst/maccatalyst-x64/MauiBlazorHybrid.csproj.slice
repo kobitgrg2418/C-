@@ -96,7 +96,7 @@ Microsoft.NETCore.App.Ref/System.Text.RegularExpressions.Generator.dll
  microsoft.extensions.configuration.fileextensions/10.0.0/lib/net10.0/Microsoft.Extensions.Configuration.FileExtensions.dll
  microsoft.extensions.configuration.json/10.0.0/lib/net10.0/Microsoft.Extensions.Configuration.Json.dll
  microsoft.extensions.configuration/10.0.0/lib/net10.0/Microsoft.Extensions.Configuration.dll
- microsoft.extensions.dependencyinjection.abstractions/10.0.0/lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+ microsoft.extensions.dependencyinjection.abstractions/10.0.16/lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
  microsoft.extensions.dependencyinjection/10.0.0/lib/net10.0/Microsoft.Extensions.DependencyInjection.dll
  microsoft.extensions.diagnostics.abstractions/10.0.0/lib/net10.0/Microsoft.Extensions.Diagnostics.Abstractions.dll
  microsoft.extensions.diagnostics/10.0.0/lib/net10.0/Microsoft.Extensions.Diagnostics.dll
@@ -110,9 +110,9 @@ Microsoft.NETCore.App.Ref/System.Text.RegularExpressions.Generator.dll
  microsoft.extensions.logging.debug/10.0.0/lib/net10.0/Microsoft.Extensions.Logging.Debug.dll
  microsoft.extensions.logging/10.0.0/lib/net10.0/Microsoft.Extensions.Logging.dll
  microsoft.extensions.options.configurationextensions/10.0.0/lib/net10.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll
- microsoft.extensions.options/10.0.0/lib/net10.0/Microsoft.Extensions.Options.dll
- microsoft.extensions.primitives/10.0.0/lib/net10.0/Microsoft.Extensions.Primitives.dll
- microsoft.extensions.validation/10.0.0/lib/net10.0/Microsoft.Extensions.Validation.dll
+ microsoft.extensions.options/10.0.16/lib/net10.0/Microsoft.Extensions.Options.dll
+ microsoft.extensions.primitives/10.0.16/lib/net10.0/Microsoft.Extensions.Primitives.dll
+ microsoft.extensions.validation/10.0.16/lib/net10.0/Microsoft.Extensions.Validation.dll
  microsoft.jsinterop/10.0.0/lib/net10.0/Microsoft.JSInterop.dll
  microsoft.maui.controls.core/10.0.0/lib/net10.0-maccatalyst26.0/Microsoft.Maui.Controls.dll
  microsoft.maui.controls.xaml/10.0.0/lib/net10.0-maccatalyst26.0/Microsoft.Maui.Controls.Xaml.dll
@@ -134,8 +134,8 @@ Microsoft.NET.ILLink.Tasks
 <NUGET>/
  microsoft.aspnetcore.components.analyzers/10.0.0/analyzers/dotnet/cs/Microsoft.AspNetCore.Components.Analyzers.dll
  microsoft.extensions.logging.abstractions/10.0.0/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Logging.Generators.dll
- microsoft.extensions.options/10.0.0/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Options.SourceGeneration.dll
- microsoft.extensions.validation/10.0.0/analyzers/dotnet/cs/Microsoft.Extensions.Validation.ValidationsGenerator.dll
+ microsoft.extensions.options/10.0.16/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Options.SourceGeneration.dll
+ microsoft.extensions.validation/10.0.16/analyzers/dotnet/cs/Microsoft.Extensions.Validation.ValidationsGenerator.dll
  microsoft.maui.controls.build.tasks/10.0.0/buildTransitive/netstandard2.0/
   Microsoft.Maui.Controls.BindingSourceGen.dll
   Microsoft.Maui.Controls.SourceGen.dll
@@ -154,7 +154,10 @@ Components/
  Pages/
   Counter.razor
   Home.razor
+  IntroPage.razor
+  Monkeys.razor
   NotFound.razor
+  Profile.razor
   Weather.razor
  Routes.razor
  _Imports.razor

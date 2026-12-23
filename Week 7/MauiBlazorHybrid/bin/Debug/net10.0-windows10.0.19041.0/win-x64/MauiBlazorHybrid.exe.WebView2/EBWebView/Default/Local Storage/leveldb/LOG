@@ -1,2 +1,3 @@
-2026/12/21-09:45:27.208 9914 Creating DB C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default\Local Storage\leveldb since it was missing.
-2026/12/21-09:45:27.257 9914 Delete type=3 #1
+2026/12/23-09:26:05.359 5e8c Recovering log #14
+2026/12/23-09:26:05.385 5e8c Delete type=0 #14
+2026/12/23-09:26:05.385 5e8c Delete type=3 #12

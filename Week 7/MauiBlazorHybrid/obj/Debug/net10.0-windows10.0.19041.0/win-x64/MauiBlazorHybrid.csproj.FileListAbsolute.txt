@@ -568,3 +568,6 @@ C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\obj\Debug\net10.0-windows
 C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\obj\Debug\net10.0-windows10.0.19041.0\win-x64\qualifiers.txt
 C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\obj\Debug\net10.0-windows10.0.19041.0\win-x64\qualifiers.txt.intermediate
 C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\obj\Debug\net10.0-windows10.0.19041.0\win-x64\MultipleQualifiersPerDimensionFound.txt
+C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\wwwroot\images\isllinton.jpg
+C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\wwwroot\images\colleges.jpg
+C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\wwwroot\images\student1.jpg

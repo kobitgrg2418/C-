@@ -7,3 +7,53 @@
 2026-12-21 04:00:27.187: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-21 04:00:27.188: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-21 04:02:59.000: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 03:23:21.732: [INFO] CurrentProfilePath: C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default
+2026-12-23 03:23:21.732: [INFO] Profiles total count: 1
+2026-12-23 03:23:21.732: [INFO] Profile: name=Profile 1 path=C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default lastActive=2026-12-21T04:01:05.428Z
+2026-12-23 03:23:21.732: [INFO] LastUsedProfileDir: C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default
+2026-12-23 03:23:21.732: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default lastActive=2026-12-21T04:01:05.428Z
+2026-12-23 03:23:21.732: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 03:23:21.732: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 03:23:21.732: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 03:23:21.732: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 03:23:34.921: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 03:25:31.753: [INFO] CurrentProfilePath: C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default
+2026-12-23 03:25:31.753: [INFO] Profiles total count: 1
+2026-12-23 03:25:31.753: [INFO] Profile: name=Profile 1 path=C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default lastActive=2026-12-23T03:23:21.995Z
+2026-12-23 03:25:31.753: [INFO] LastUsedProfileDir: C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default
+2026-12-23 03:25:31.753: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default lastActive=2026-12-23T03:23:21.995Z
+2026-12-23 03:25:31.753: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 03:25:31.753: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 03:25:31.753: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 03:25:31.753: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 03:26:38.483: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 03:27:05.844: [INFO] CurrentProfilePath: C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default
+2026-12-23 03:27:05.844: [INFO] Profiles total count: 1
+2026-12-23 03:27:05.844: [INFO] Profile: name=Profile 1 path=C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default lastActive=2026-12-23T03:26:34.048Z
+2026-12-23 03:27:05.844: [INFO] LastUsedProfileDir: C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default
+2026-12-23 03:27:05.844: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default lastActive=2026-12-23T03:26:34.048Z
+2026-12-23 03:27:05.844: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 03:27:05.844: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 03:27:05.844: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 03:27:05.844: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 03:33:56.443: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 03:34:21.143: [INFO] CurrentProfilePath: C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default
+2026-12-23 03:34:21.143: [INFO] Profiles total count: 1
+2026-12-23 03:34:21.143: [INFO] Profile: name=Profile 1 path=C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default lastActive=2026-12-23T03:27:06.059Z
+2026-12-23 03:34:21.143: [INFO] LastUsedProfileDir: C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default
+2026-12-23 03:34:21.143: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default lastActive=2026-12-23T03:27:06.059Z
+2026-12-23 03:34:21.143: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 03:34:21.143: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 03:34:21.143: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 03:34:21.143: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 03:34:40.967: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 03:41:05.262: [INFO] CurrentProfilePath: C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default
+2026-12-23 03:41:05.262: [INFO] Profiles total count: 1
+2026-12-23 03:41:05.262: [INFO] Profile: name=Profile 1 path=C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default lastActive=2026-12-23T03:34:38.744Z
+2026-12-23 03:41:05.262: [INFO] LastUsedProfileDir: C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default
+2026-12-23 03:41:05.262: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\ACER NITRO\Desktop\C#\week 7\MauiBlazorHybrid\bin\Debug\net10.0-windows10.0.19041.0\win-x64\MauiBlazorHybrid.exe.WebView2\EBWebView\Default lastActive=2026-12-23T03:34:38.744Z
+2026-12-23 03:41:05.262: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 03:41:05.262: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 03:41:05.262: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 03:41:05.262: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 03:49:14.934: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

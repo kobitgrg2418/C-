@@ -17,6 +17,18 @@
       "PackagePath": "staticwebassets\\app.css"
     },
     {
+      "Id": "C:\\Users\\ACER NITRO\\Desktop\\C#\\week 7\\MauiBlazorHybrid\\wwwroot\\images\\colleges.jpg",
+      "PackagePath": "staticwebassets\\images\\colleges.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER NITRO\\Desktop\\C#\\week 7\\MauiBlazorHybrid\\wwwroot\\images\\isllinton.jpg",
+      "PackagePath": "staticwebassets\\images\\isllinton.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER NITRO\\Desktop\\C#\\week 7\\MauiBlazorHybrid\\wwwroot\\images\\student1.jpg",
+      "PackagePath": "staticwebassets\\images\\student1.jpg"
+    },
+    {
       "Id": "C:\\Users\\ACER NITRO\\Desktop\\C#\\week 7\\MauiBlazorHybrid\\wwwroot\\index.html",
       "PackagePath": "staticwebassets\\index.html"
     },
